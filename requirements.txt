@@ -1,0 +1,16 @@
+# Core dependencies for LangChain Llama Stack Safety
+llama-stack-client>=0.1.0
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.1.0
+
+# Document processing dependencies
+beautifulsoup4>=4.9.0
+markdownify>=0.11.0
+readability-lxml>=0.8.0
+requests>=2.25.0
+
+# Optional API dependencies (install with pip install -e .[api])
+# ray[serve]>=2.0.0
+# starlette>=0.20.0
+# uvicorn>=0.18.0
